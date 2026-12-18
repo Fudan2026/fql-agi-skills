@@ -1,0 +1,4 @@
+paper_id,title,verdict,reason,tags
+P1,Complementary learning systems,核心相关,直接提出复述避免干扰的机制框架,CLS
+P2,Sparse coding for natural images,边缘,只做稀疏表征未涉及持续学习,sparse
+P3,Weather forecasting with transformers,不相关,与三机制及持续学习无关,none

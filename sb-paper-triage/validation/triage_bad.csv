@@ -1,0 +1,4 @@
+paper_id,title,verdict,reason,tags
+P1,Some paper,核心相关,理由,none
+P2,Other paper,强相关,理由,CLS
+P3,Third paper,不相关,,none
